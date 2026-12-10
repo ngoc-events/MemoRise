@@ -20,9 +20,9 @@ vp.setAttribute('content','width='+w+', initial-scale='+s+', minimum-scale='+s+'
 var was=de.classList.contains('tabl');de.classList.add('tab');de.classList.toggle('tabl',!p);if(was!=!p&&typeof home=='function'&&typeof VIEW!='undefined'&&VIEW=='home')setTimeout(home,30)}catch(e){}}
 t();addEventListener('orientationchange',function(){setTimeout(t,60);setTimeout(t,300)});addEventListener('resize',function(){clearTimeout(window.__rt);window.__rt=setTimeout(t,120)});
 if(window.matchMedia)try{matchMedia('(orientation: portrait)').addEventListener('change',t)}catch(e){}})()</script>
-<meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#171C25" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#171C25" media="(prefers-color-scheme: dark)"><script>/* ver_126: keep the browser / Android system bars the colour of the app background */(function(){const f=()=>{try{const c=getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();if(!c)return;document.querySelectorAll("meta[name=theme-color]").forEach(m=>{m.removeAttribute("media");m.setAttribute("content",c)})}catch(e){}};addEventListener("DOMContentLoaded",()=>{f();new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme","class","style"]})});matchMedia("(prefers-color-scheme: dark)").addEventListener("change",f)})()</script>
 <script>(function(){function f(){try{var h=innerHeight;if(navigator.standalone===true){var p=innerHeight>=innerWidth,a=Math.max(screen.width,screen.height),b=Math.min(screen.width,screen.height),sh=(p?a:b)/(window.__vs||1);if(sh>h)h=sh}document.documentElement.style.setProperty('--fh',h+'px')}catch(e){}}f();addEventListener('resize',f);addEventListener('orientationchange',function(){setTimeout(f,150)});addEventListener('pageshow',f)})()</script>
-<title>Lexi Mundo App_ver_125</title><meta name="apple-mobile-web-app-title" content="Lexi Mundo"><meta name="application-name" content="Lexi Mundo">
+<title>Lexi Mundo App_ver_126</title><meta name="apple-mobile-web-app-title" content="Lexi Mundo"><meta name="application-name" content="Lexi Mundo">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap&text=%D0%90%D0%91%D0%92%D0%93%D0%94%D0%95%D0%96%D0%97%D0%98%D0%99%D0%9A%D0%9B%D0%9C%D0%9D%D0%9E%D0%9F%D0%A0%D0%A1%D0%A2%D0%A3%D0%A4%D0%A5%D0%A6%D0%A7%D0%A8%D0%A9%D0%AA%D0%AB%D0%AC%D0%AD%D0%AE%D0%AF%D0%B0%D0%B1%D0%B2%D0%B3%D0%B4%D0%B5%D0%B6%D0%B7%D0%B8%D0%B9%D0%BA%D0%BB%D0%BC%D0%BD%D0%BE%D0%BF%D1%80%D1%81%D1%82%D1%83%D1%84%D1%85%D1%86%D1%87%D1%88%D1%89%D1%8A%D1%8B%D1%8C%D1%8D%D1%8E%D1%8F%D0%81%D1%91%CC%81"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f7fb;--card:#fff;--tx:#1f2430;--mu:#6b7280;--pr:#1d6fd8;--ok:#2e9e5b;--bad:#d64545;--bd:#e3e6ee}
@@ -1069,7 +1069,7 @@ function CUP(lk,big){const g=lk?['#C9D2E3','#B3BED3','#E3E9F3','#9AA6BD','#B3BED
 function mascDeco(W,H){if(C.id!='vi')return'';const s=58;return`<image href="${picUri('vh3')}" x="${W*.05}" y="${H-s-8}" width="${s}" height="${s}"/><image href="${picUri('vh2')}" x="${W*.95-s}" y="${H-s-14}" width="${s}" height="${s}"/>`}
 </script>
 <script>
-const APP_VER='Lexi Mundo App_ver_125';
+const APP_VER='Lexi Mundo App_ver_126';
 const sv=(b,v='0 0 48 48')=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${v}" aria-hidden="true">${b}</svg>`;
 const IC={
 learn:sv('<rect x="14" y="30" width="20" height="14" rx="4" fill="#FF8A5B"/><rect x="12" y="27" width="24" height="6" rx="3" fill="#FF6B3D"/><path d="M24 27V17" stroke="#2FBF71" stroke-width="3" stroke-linecap="round"/><path d="M24 20C24 12 17 10 11 12c0 7 5 10 13 8z" fill="#6EE7B7"/><path d="M24 17c0-7 6-9 12-7 0 7-5 9-12 7z" fill="#2FBF71"/>'),
@@ -1188,7 +1188,7 @@ const COURSES={
  vi:{id:'vi',name:'Vietnamese',own:'Tiếng Việt',tts:'vi-VN',wk:'vi',key:'viSRS_v1',kb:'device',grp:1,forms:0,lax:1,trans:0,gram:0,dial:0,font:0,L:'Ă',hi:['Cùng học','nào!'],
   ex:'xin chào - hello&#10;cảm ơn - thank you',sx:'Tôi thích đọc sách. ; I like reading books.',chips:['cảm ơn','xe đạp','đẹp','beautiful','to eat','friend'],
   test:'Xin chào! Bạn có khỏe không? Hôm nay trời đẹp quá.',tip:'iPhone/iPad: Settings → Accessibility → Spoken Content → Voices → Vietnamese → download an Enhanced voice (e.g. Linh).<br>Android: Settings → Text-to-speech output → Google Speech Services → install Vietnamese voice data.<br>Windows/Edge: "Microsoft HoaiMy/NamMinh Online (Natural)". Chrome desktop: "Google Tiếng Việt".'},
- es:{id:'es',name:'Spanish',own:'Español',tts:'es-ES',wk:'es',key:'esSRS_v1',kb:'device',grp:0,edt:1,forms:1,lax:0,trans:0,gram:0,dial:0,font:0,L:'Ñ',hi:['¡Vamos a','aprender!'],
+ es:{id:'es',name:'Spanish',own:'Español',tts:'es-ES',wk:'es',key:'esSRS_v1',kb:'device',grp:0,edt:1,forms:1,lax:1,trans:0,gram:0,dial:0,font:0,L:'Ñ',hi:['¡Vamos a','aprender!'],
   ex:'hola - hello&#10;gracias - thank you',sx:'Me gusta leer libros. ; I like reading books.',chips:['gracias','hablar','bonito','beautiful','to eat','friend'],
   PN:['yo','tú','él / ella','nosotros','vosotros','ellos'],
   test:'¡Hola! ¿Cómo estás? Hoy hace buen tiempo.',tip:'iPhone/iPad: Settings → Accessibility → Spoken Content → Voices → Spanish (Spain) → download an Enhanced voice (e.g. Mónica, Jorge).<br>Android: Settings → Text-to-speech output → Google Speech Services → install Spanish (Spain) voice data.<br>Windows/Edge: "Microsoft Elvira/Alvaro Online (Natural)". Chrome desktop: "Google español".'},
@@ -2091,7 +2091,7 @@ $.innerHTML=`<h1>📚 Vocabulary</h1><div class="card">
 <button onclick="document.getElementById('f').click()">Upload .txt/.csv file</button><input type="file" id="f" accept=".txt,.csv,.tsv" hidden onchange="fl(this)"></div><div id="m" class="mu" style="margin-top:6px"></div></div>
 <div id="ed"></div>
 ${S.cards.length?`<div class="card"><b>🎨 Illustrations</b><div class="row" style="margin-top:8px">${(()=>{const n=S.cards.filter(c=>!c.img||((c.iv||0)<ILLV)).length;return `<button class="p" id="gb" onclick="genImgs()" ${n?'':'disabled'}>${n?'Draw '+n+' pictures in the Lexi Mundo style':'All words have pictures'}</button>`})()}</div><div id="gm" class="mu" style="margin-top:6px"></div></div>`:''}
-<div class="card"><div class="row" style="align-items:center;justify-content:space-between;flex-wrap:nowrap"><b id="vc"></b><select id="sf" onchange="SETF=this.value;paintList()"></select></div><div class="list" id="vl" style="margin-top:6px"></div>
+<div class="vlw"><div class="row" style="align-items:center;justify-content:space-between;flex-wrap:nowrap"><b id="vc"></b><select id="sf" onchange="SETF=this.value;paintList()"></select></div><div class="list" id="vl" style="margin-top:6px"></div>
 ${S.cards.length?`<div class="row" style="margin-top:8px"><button onclick="if(confirm('Reset all learning progress?')){S.cards.forEach(c=>Object.assign(c,{ef:2.5,int:0,reps:0,due:0,lapses:0,memory_score:0,correct_count:0,wrong_count:0,last_reviewed:0,recent:[],u:Date.now()}));save();vocab()}">Reset progress</button><button onclick="if(confirm('Delete all vocabulary?')){S.cards.forEach(c=>S.dead[c.k]=Date.now());S.cards=[];save();vocab()}">Delete all</button></div>`:''}</div>
 <button class="w" onclick="dataView()">📊 View learning data</button><button class="w" onclick="backupView()">💾 Backup & restore</button><button class="w" onclick="home()">← Home</button><div class="mu sy" style="text-align:center;margin-top:8px">${syLine()}</div>`;paintList()}
 let SETF='__all';
@@ -2103,7 +2103,7 @@ function paintList(){const vl=document.getElementById('vl');if(!vl)return;
   document.getElementById('sf').innerHTML=opt('__all',`All sets (${S.cards.length})`)+names.map(n=>opt(n,`${n} (${S.cards.filter(c=>c.set===n).length})`)).join('')+(noSet?opt('',`No set (${noSet})`):'');
   const rows=S.cards.map((c,i)=>[c,i]).filter(([c])=>SETF==='__all'||(c.set||'')===SETF);
   document.getElementById('vc').textContent=`${rows.length} words`;
-  vl.innerHTML=rows.map(([c,i])=>`<div><span style="display:flex;align-items:center;gap:8px">${thumb(c,28)}<span>${esc(c.ru)}${c.rd&&pyOn()?` <small class="mu">${esc(c.rd)}</small>`:''} – ${esc(c.en)}</span></span><span style="display:flex;align-items:center;gap:8px;white-space:nowrap"><span class="tag">${esc(c.set||'No set')}</span><a href="#" onclick="editImg(${i});return false">✏️ edit</a> · <a href="#" onclick="del(${i});return false">delete</a></span></div>`).join('')}
+  vl.innerHTML=rows.map(([c,i])=>`<div><span style="display:flex;align-items:center;gap:8px">${thumb(c,28)}<span>${esc(c.ru)}${c.rd&&pyOn()?` <small class="mu">${esc(c.rd)}</small>`:''} – ${esc(c.en)}</span></span><span style="display:flex;align-items:center;gap:8px;white-space:nowrap"><span class="tag">${esc(c.set||'No set')}</span><a href="#" class="vib" title="Edit" aria-label="Edit" onclick="editImg(${i});return false"><svg class="vic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L15.5 4.5a2.1 2.1 0 013 3L8 18z" fill="#FFC233"/><path d="M4 20l1-5 3 3z" fill="#3A3F4B"/><path d="M14 6l4 4" stroke="#E39A00" stroke-width="2"/></svg></a><a href="#" class="vib" title="Delete" aria-label="Delete" onclick="del(${i});return false"><svg class="vic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="2" fill="#FF6A7C"/><rect x="3.5" y="4.5" width="17" height="3" rx="1.5" fill="#E2475B"/><rect x="9.5" y="2.5" width="5" height="3" rx="1" fill="#E2475B"/><path d="M10 11v6M14 11v6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></a></span></div>`).join('')}
 function saveSet(i){const c=S.cards[i];c.set=document.getElementById('es').value.trim();c.u=Date.now();save();vocab();editImg(i)}
 const needGram=c=>c.pos===undefined||(['Он','Она','Оно'].includes(c.pos)&&c.fv!==2);
 function saveGram(i){const c=S.cards[i];c.pos=document.getElementById('egp').value;c.form=document.getElementById('egf').value.trim();c.fv=2;c.u=Date.now();save();vocab();editImg(i)}
@@ -2353,7 +2353,12 @@ const normSeq=(arr,en)=>{const out=[];arr.forEach((w,i)=>{const k=nk(w);if(en){c
 function lcsMark(a,b){const n=a.length,m=b.length,d=Array.from({length:n+1},()=>Array(m+1).fill(0));
   for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)d[i][j]=a[i].t==b[j].t?d[i+1][j+1]+1:Math.max(d[i+1][j],d[i][j+1]);
   const ma=new Set(),mb=new Set();let i=0,j=0;while(i<n&&j<m){if(a[i].t==b[j].t){ma.add(a[i].i);mb.add(b[j].i);i++;j++}else if(d[i+1][j]>=d[i][j+1])i++;else j++}return{ma,mb}}
-function sbCheck(){if(G.ans)return;const B=G.B,s=G.c;if(!B.placed.length)return;G.ans=true;
+const FW={es:'a al de del en con por para el la los las un una unos unas lo',fr:"à au aux de du des d' en le la les l' un une pour avec dans sur par",ru:'в во на с со к ко по о об обо у из от до за для при',vi:'của ở với cho các những một'};
+function sbNear(B,s){if(B.dir!='er')return null;const fw=new Set((FW[C.id]||'').split(' ').map(nk)),g=B.placed.map(id=>nk(B.tiles.find(t=>t.id==id).t)),t=B.target.map(nk);if(g.join(' ')==t.join(' '))return null;
+  let i=0;const miss=[];t.forEach((w,j)=>{if(i<g.length&&g[i]==w)i++;else miss.push(B.target[j])});return i==g.length&&miss.length&&miss.length<=2&&miss.every(w=>fw.has(nk(w)))?miss:null}
+function sbCheck(){if(G.ans)return;const B=G.B,s=G.c;if(!B.placed.length)return;
+  {const nm=sbNear(B,s);if(nm){B.near=1;try{sfx('tap')}catch(e){}document.getElementById('fb').innerHTML=`<div class="fb near" style="font-size:20px;line-height:1.6;font-weight:700"><div style="font-size:18px">🟠 Nearly correct!</div><div class="mu" style="font-weight:400;margin-top:4px">Missing: <b style="color:#E8890C">${esc(nm.join(', '))}</b></div><div class="mu" style="font-weight:400;margin-top:6px">Correct:</div>${esc(s.ru)}<div class="mu" style="font-weight:400;font-size:15px;margin-top:6px">Add the missing word, then press Check again.</div></div>`;return}}
+  G.ans=true; /* ver_126: only a small word (preposition / article) missing → orange "Nearly correct", fix it, then go on */
   const got=B.placed.map(id=>B.tiles.find(t=>t.id==id).t),en=B.dir=='re',gn=normSeq(got,en),tn=normSeq(B.target,en),ok0=gn.length==tn.length&&gn.every((x,i)=>x.t==tn[i].t),{ma,mb}=lcsMark(gn,tn),miss=tn.filter(x=>!mb.has(x.i)).map(x=>B.target[x.i]),/* ver_103: into English, a missing a/an/the still counts as right – it stays green but is pointed out */AR=w=>/^(a|an|the)$/.test(nk(w)),pa=got.filter(AR).map(nk),am=B.target.filter(AR).map(nk).filter(x=>{const j=pa.indexOf(x);if(j>=0){pa.splice(j,1);return false}return true}),soft=ok0&&en&&am.length>0,ok=ok0;sRec(ok);
   document.getElementById('sbk').style.display='none';{const g=document.getElementById('go');(g.closest('.sbgo')||g).style.display='none'}
   document.getElementById('fb').innerHTML=`<div class="fb ${ok?'ok':'no'}" style="font-size:20px;line-height:1.6;font-weight:700">${soft?`<div class="mu" style="font-weight:400;margin-top:4px">Missing: <b>${esc([...new Set(am)].join(', '))}</b> – still correct ✔</div><div class="mu" style="font-weight:400;margin-top:6px">Correct:</div>`:ok?'':`${miss.some(w=>!gn.some(x=>x.t==nk(w)))?`<div class="mu" style="font-weight:400;margin-top:4px">Missing: <b style="color:var(--bad)">${esc(miss.filter(w=>!gn.some(x=>x.t==nk(w))).join(', '))}</b></div>`:''}${miss.some(w=>gn.some(x=>x.t==nk(w)))?`<div class="mu" style="font-weight:400;margin-top:4px">Wrong position: <b style="color:var(--bad)">${esc(miss.filter(w=>gn.some(x=>x.t==nk(w))).join(', '))}</b></div>`:''}<div class="mu" style="font-weight:400;margin-top:6px">Correct:</div>`}${esc(B.dir=='re'?s.en:s.ru)}</div>${s.exp?miss.map(w=>s.exp[nk(w)]).filter(Boolean).map(t=>`<div style="margin:6px 0;text-align:left;font-size:16px">💡 ${esc(t)}</div>`).join(''):''}${s.note?`<div class="mu" style="margin:6px 0">${esc(s.note)}</div>`:''}${fbar('speak(G.c.ru)')}`;
@@ -3775,7 +3780,7 @@ const GH={
 const gT=(ic,t,f,c,w)=>`<button class="gmt${w?' gwd':''}" style="--c:${c}" onclick="${f}"><span class="gi">${ic}</span><span class="gl">${t}</span></button>`;
 const gSec=(ic,t,body)=>`<section class="gsec"><h2>${ic}${t}</h2><div class="g6">${body}</div></section>`;
 function gamesHtml(){const L=x=>x.replace('>Я</text>','>'+C.L+'</text>');return heroGames()+`<div class="gwrap">`+(S.cards.length?
- gSec(L(GH.words),'WORDS',gT(L(GIC.learn),'Learn New Word','learn()','#238CF4')+gT(GIC.flash,'Flashcards',"start('flash')",'#F5B82E')+gT(GIC.match,'Matching',"start('match','mix')",'#8B6CF0')+gT(GIC.quiz,'Quiz',"start('choice','mix')",'#2BB57F')+gT(GIC.listen,'Listen &amp; choose',"start('listen')",'#FF454D')+gT(GIC.typing,'Typing',"start('typing')",'#238CF4')+gT(GIC.puzzle,'Word Puzzle',"start('puzzle')",'#8B6CF0')+gT(GIC.speak,'Speak Up','startSpeak()','#FF454D')+(C.id=='zh'&&window.HZ100?gT(GIC.hzw,'Hanzi Writing','hzPractice()','#2BB57F'):'')+(cFlag('forms')?gT(GIC.forms,'Form Challenge','startForms()','#2BB57F'):''))+
+ gSec(L(GH.words),'WORDS',gT(L(GIC.learn),'Learn New Word','learn()','#238CF4')+gT(GIC.flash,'Flashcards',"start('flash')",'#F5B82E')+gT(GIC.match,'Matching',"start('match','mix')",'#8B6CF0')+gT(GIC.quiz,'Quiz',"start('choice','mix')",'#2BB57F')+gT(GIC.listen,'Listen &amp; choose',"start('listen')",'#FF454D')+gT(GIC.typing,'Typing',"start('typing')",'#238CF4')+gT(GIC.puzzle,'Word Puzzle',"start('puzzle')",'#8B6CF0')+gT(GIC.speak,'Speak Up','startSpeak()','#FF454D')+(C.id=='zh'&&window.HZ100?gT(GIC.hzw,'Hanzi Writing','hzHub()','#2BB57F'):'')+(cFlag('forms')?gT(GIC.forms,'Form Challenge','startForms()','#2BB57F'):''))+
  gSec(GH.sent,'SENTENCES',gT(GIC.sbuild,'Sentence Builder',"startSent('sbuild')",'#238CF4',1)+gT(GIC.sfill,'Fill the Blank',"startSent('sfill')",'#F5B82E',1)+gT(GIC.efix,'Find the Mistake',"startSent('efix')",'#FF454D',1)+(C.trans?gT(GIC.trans,'Sentence Transformer',"startSent('trans')",'#8B6CF0',1):''))
  :`<div class="card" style="text-align:center">No vocabulary yet. Add some words in Setting to get started.</div>`)+
  gSec(GH.dg,'DIALOGUE &amp; GRAMMAR',gT(GIC.dial,'Dialogue','dialogueHub()','#FF454D',1)+gT(GIC.gram,'Grammar','gramHub()','#2BB57F',1))+`</div>`}
@@ -4205,7 +4210,7 @@ function learnNext(){
   else qView(head,c,t.t=='listen',t.t=='er'?'er':'re')}
 function finalView(head,B){G.B=B;G.L=shuf(B.map((_,i)=>i));G.R=shuf(B.map((_,i)=>i));G.sel=null;G.miss=new Set();G.m=0;G.lock=false;G.t='fin';
   $.innerHTML=head+`<div class="sub" style="margin-bottom:10px">Final round: match each ${C.name} word (tap it to hear it) with its picture and English meaning</div>${mgGrid(G.L.map(i=>`<button id="l${i}" onclick="mt('l',${i})">${esc(B[i].ru)}</button>`),G.R.map(i=>`<button id="r${i}" onclick="mt('r',${i})">${imgHtml(B[i],56)}<div style="font-size:13px;line-height:1.2;margin-top:3px">${esc(B[i].en)}</div></button>`),100)}`}
-function matchView(head,B){G.B=B;G.L=shuf(B.map((_,i)=>i));G.R=shuf(B.map((_,i)=>i));G.sel=null;G.miss=new Set();G.m=0;G.lock=false;
+function matchView(head,B){setTimeout(()=>{const m=$.querySelector('.mg');if(m&&(C.id=='fr'||C.id=='es'))m.classList.add('eq')});G.B=B;G.L=shuf(B.map((_,i)=>i));G.R=shuf(B.map((_,i)=>i));G.sel=null;G.miss=new Set();G.m=0;G.lock=false;
   const o=['am'];if(B.every(c=>c.img))o.push('wi');const t=o[Math.floor(Math.random()*o.length)];G.t=t;
   const hint={wm:`Tap a ${C.name} word, then tap its ${MLN()} meaning`,wi:`Tap a ${C.name} word, then tap its matching image`,am:`Listen to the audio, then tap the ${MLN()} meaning`}[t];
   $.innerHTML=head+`${B.length>=6?'':`<div class="sub" style="margin-bottom:10px">${hint}</div>`}${mgGrid(G.L.map((i,k)=>`<button id="l${i}" onclick="mt('l',${i})">${t=='am'?`<span class="ico">${SPK}</span> ${k+1}`:esc(B[i].ru)}</button>`),G.R.map(i=>`<button id="r${i}" onclick="mt('r',${i})">${t=='wi'?(B.length>=5?imgRaw:imgHtml)(B[i],56)+'<div style="font-size:13px;line-height:1.2;margin-top:3px">'+esc(B[i].en)+'</div>':esc(B[i].en)}</button>`),t=='wi'?100:66)}`}
@@ -5919,6 +5924,10 @@ const _js=window.jStart;window.jStart=function(){JGX=null;return _js.apply(this,
 .lbmenu{position:fixed;inset:0;z-index:80;background:#0005;display:flex;align-items:flex-end;justify-content:center}.lbmenu>div{width:min(520px,100%);background:var(--card);border-radius:22px 22px 0 0;padding:14px 14px calc(14px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px #0003}
 .lbmenu button{display:block;width:100%;text-align:left;margin:0 0 6px;border-radius:14px}
 .lbab svg{width:20px;height:20px;vertical-align:-4px}.lbpriv svg,.lbsr svg{width:20px;height:20px;flex:none}.lbw0 .w svg,.lbgo svg{width:20px;height:20px;vertical-align:-4px}
+.fb.near{background:color-mix(in srgb,#FF9F1A 18%,var(--card));border:2px solid #FF9F1A;color:var(--tx)}
+.vlw{margin:14px -6px;padding:12px 6px;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.vlw .list>div{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;padding:8px 0;gap:6px}.vlw .list>div>span:first-child{flex:1;min-width:0}.vlw .list>div>span:last-child{flex:none;gap:2px!important}.vlw .tag{max-width:76px;overflow:hidden;text-overflow:ellipsis}.vib{display:inline-flex;padding:4px;border-radius:8px}.vib:active{background:var(--card)}.vic{width:20px;height:20px;display:block}
+.mg.eq button[id^="l"]{font-size:inherit;font-weight:700}
 .lbemp{text-align:center;color:var(--mu);padding:26px 12px}.lbemp img{height:110px;display:block;margin:0 auto 10px}
 </style>
 <script>
@@ -6126,10 +6135,15 @@ window.lbPub=async function(n){if(typeof ghRepo!='function'||!ADM)return;const W
     if(k>=3)nt(PENT[Math.min(b+4,9)],.16,.36,'sine',.06);sparkle(.12,Math.min(3+k,9),.018)}
   function noSnd(){nt(330,0,.16,'triangle',.06,260);nt(247,.12,.28,'triangle',.06,196);nt(98,.02,.22,'sine',.05)}
   function fanfare(){[523.25,659.25,783.99,1046.5].forEach((f,i)=>{nt(f,i*.1,.24,'triangle',.07);nt(f*2,i*.1,.14,'sine',.015)});[1046.5,1318.5,1568].forEach(f=>nt(f,.45,.7,'triangle',.05));sparkle(.42,14,.02)}
+  function confetti(n){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const b=document.querySelector('.qh .bar');if(!b)return;const r=b.getBoundingClientRect(),f=b.querySelector('i'),fx=f?f.getBoundingClientRect().right:r.left+r.width/2,y=r.top+r.height/2,
+    C=['#FFC233','#FF465C','#2589FF','#5BE0AE','#B57CFF','#FF8A00'],N=Math.min(10+n*2,26);
+    for(let i=0;i<N;i++){const p=document.createElement('i'),s=4+Math.random()*4;p.style.cssText=`position:fixed;left:${fx-s/2}px;top:${y-s/2}px;width:${s}px;height:${s*(Math.random()<.5?1:1.8)}px;background:${C[i%C.length]};border-radius:${Math.random()<.4?'50%':'2px'};pointer-events:none;z-index:95`;document.body.appendChild(p);
+      const dx=(Math.random()-.5)*150,up=-(20+Math.random()*45),dn=30+Math.random()*50,rot=(Math.random()-.5)*720;
+      p.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:`translate(${dx*.6}px,${up}px) rotate(${rot/2}deg)`,opacity:1,offset:.35},{transform:`translate(${dx}px,${dn}px) rotate(${rot}deg)`,opacity:0}],{duration:900+Math.random()*400,easing:'cubic-bezier(.2,.6,.4,1)'}).onfinish=()=>p.remove()}}
   function badge(n){const d=document.createElement('div');d.className='cmb';d.textContent=(n>=10?'🌟 ':n>=5?'🔥 ':'⚡ ')+n+' in a row!';document.body.appendChild(d);setTimeout(()=>d.remove(),1400)}
   const base=window.sfx;
   window.sfx=function(k){if(!sfxOn())return;const now=Date.now();
-    if(k=='ok'){if(now-lastT.ok<350)return;lastT.ok=now;combo++;try{okSnd(combo)}catch(e){}if(combo==3||combo==5||combo%10==0)setTimeout(()=>{badge(combo);try{fanfare()}catch(e){}},260);return}
+    if(k=='ok'){if(now-lastT.ok<350)return;lastT.ok=now;combo++;try{okSnd(combo)}catch(e){}if(combo>=3)setTimeout(()=>confetti(combo),120);if(combo==5||combo%10==0)setTimeout(()=>{try{fanfare()}catch(e){}},260);return} /* ver_126: a light confetti burst on the progress bar instead of the badge */
     if(k=='no'){if(now-lastT.no<350)return;lastT.no=now;combo=0;try{noSnd()}catch(e){}return}
     if(k=='win'){combo=0;try{fanfare()}catch(e){}return}
     if(k=='tap'){try{nt(620,0,.045,'sine',.022);nt(1240,0,.03,'sine',.006)}catch(e){}return}
@@ -6361,6 +6375,53 @@ const jB=window.jBuildGroup;if(jB)window.jBuildGroup=function(){const J=jB.apply
 const jR=window.jRun;window.jRun=function(){const j=G&&G.J,job=j&&j.jobs[j.i];
   if(job&&job.t=='hzw'){G.job=job;VIEW='game';G.done=j.i;const h=jHead();return hzWriteWord(h,job.c.ru,()=>jNext())}
   const r=jR.apply(this,arguments);if(job&&job.t=='card'&&C.id=='zh'&&job.c)hzUnder(job.c);return r};
+})();
+</script>
+
+<style>
+/* ===== ver_126: Hanzi Writing follows the Journey – the characters of the course words, in lesson order ===== */
+.hzj{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;margin:10px 0 16px}
+.hzj button{position:relative;margin:0;padding:6px 2px 4px;border-radius:14px;background:var(--card);border:1px solid var(--bd);color:var(--tx);box-shadow:none;text-align:center}
+.hzj b{display:block;font:600 30px/1.2 "Noto Sans SC",sans-serif}.hzj small{display:block;font-size:11px;color:var(--mu)}
+.hzj button.dn{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--card))}.hzj button.dn:after{content:'✓';position:absolute;right:5px;top:2px;font-size:11px;color:var(--ok);font-weight:900}
+.hzj .uh{grid-column:1/-1;margin:6px 2px 0;font-weight:800;color:var(--mu);font-size:13px;letter-spacing:.04em}
+.hzctx{font-size:16px;margin:2px 0 6px}.hzctx b{font:700 22px "Noto Sans SC",sans-serif}
+.hzanim{display:flex;justify-content:center;margin:4px 0}.hzanim svg{width:120px;height:120px;border-radius:16px;background:color-mix(in srgb,var(--pr) 5%,var(--card));border:1px dashed var(--bd)}
+.hzanim .gh path{fill:light-dark(#e9ecf1,#2a2e35)}
+</style>
+<script>
+(function(){
+const isH=ch=>/[㐀-鿿]/.test(ch);
+/* every Hanzi of the Journey words, first appearance only, in lesson order */
+function list(){let J;try{J=jBuild()}catch(e){return[]}const seen=new Set(),out=[];
+  J.units.forEach(u=>(u.W||[]).forEach(w=>{const cs=[...w.ru].filter(isH);let py=[];try{py=pySplit(w.rd,cs.length)||[]}catch(e){}
+    cs.forEach((ch,i)=>{if(seen.has(ch))return;seen.add(ch);out.push({c:ch,w,py:py[i]||'',u:u.n})})}));return out}
+const st=()=>{S.hz=S.hz||{};return S.hz},done=ch=>{const r=st()[ch];return r&&r.w>0};
+const mn=w=>typeof cEn=='function'?cEn(w):w.en;
+const ctx=x=>`<div class="hzctx" data-keep><b>${esc(x.c)}</b> ${x.py?`<span class="mu">${esc(x.py)}</span>`:''} · in <b>${esc(x.w.ru)}</b> <span class="mu">${esc(x.w.rd||'')}</span> — ${esc(mn(x.w))}</div>`;
+const cue=x=>`<div class="hzctx" data-keep>${[...x.w.ru].map(ch=>ch==x.c?'<b style="color:var(--pr)">＿</b>':`<b>${esc(ch)}</b>`).join('')} ${x.py?`· <b style="font-size:18px">${esc(x.py)}</b>`:''}</div><div class="mu" style="margin-bottom:4px">${esc(x.w.rd||'')} — ${esc(mn(x.w))}</div>`;
+window.hzHub=function(){VIEW='menu';TAB='games';const L=list(),n=L.filter(x=>done(x.c)).length;let u=null,g='';
+  L.forEach((x,i)=>{if(x.u!==u){u=x.u;g+=`<div class="uh">UNIT ${esc(String(u))}</div>`}g+=`<button class="${done(x.c)?'dn':''}" onclick="hzOne(${i})"><b>${esc(x.c)}</b><small>${esc(x.py)}</small></button>`});
+  $.innerHTML=`<div class="lbtop"><button onclick="go('games')">‹</button><h1>Hanzi Writing</h1><span style="width:44px"></span></div>
+  <div class="lbgo"><button class="p" onclick="hzLearn()">🌱 Write 5 new</button><button onclick="hzPractice()">✍️ Practice</button></div><div class="mu" style="font-size:13px;margin:-4px 2px 0">${n} / ${L.length} characters written</div>
+  <div class="hzj" data-keep>${g||'<div class="lbemp">No characters yet.</div>'}</div>`;$.scrollTop=0};
+/* one character: watch it, then write it */
+async function screen(x,head,opt){const d=await hzData(x.c);if(!d){if(opt.onDone)opt.onDone(null);return}
+  $.innerHTML=head+`<div class="card" style="text-align:center">${opt.blind?cue(x):ctx(x)}${opt.blind?'':`<div class="hzanim" id="hza"></div>`}<div class="mu" style="font-size:13px">${opt.blind?'Write it from memory – after two misses the next stroke is shown.':'Now trace it, stroke by stroke.'}</div><div id="hzp"></div>
+  <div class="row" style="justify-content:center"><button onclick="hzJH()">💡 Hint</button><button onclick="hzJA()">↻ Again</button>${opt.skip?'<button onclick="hzJS()">Skip →</button>':''}</div><div id="fb"></div></div>`;
+  if(!opt.blind){const a=document.getElementById('hza');if(a)hzShowWord(a,x.c)}
+  const pad=hzPad(document.getElementById('hzp'),d,{blind:opt.blind,onDone:r=>{const s=st()[x.c]||(st()[x.c]={});s.w=(s.w||0)+1;s.t=Date.now();save();try{sfx('ok')}catch(e){}if(opt.onDone)setTimeout(()=>opt.onDone(r),550)}});
+  window.hzJH=pad.hint;window.hzJA=()=>screen(x,head,opt);window.hzJS=()=>opt.onDone&&opt.onDone(null);say(x.c)}
+const say=t=>{try{speak(t)}catch(e){}};
+const bar=(i,n,t)=>`<div class="row qh"><button onclick="hzHub()">✕</button><div class="bar"><i style="width:${Math.round(i/n*100)}%"></i></div><span class="mu">${t} · ${i+1}/${n}</span></div>`;
+window.hzOne=function(i){const x=list()[i];if(!x)return;VIEW='game';G={mode:'hzw'};screen(x,`<div class="lbtop"><button onclick="hzHub()">‹</button><h1>${esc(x.c)}</h1><span style="width:44px"></span></div>`,{onDone:()=>hzHub()})};
+window.hzLearn=function(){const L=list().filter(x=>!done(x.c)).slice(0,5);if(!L.length)return hzPractice();VIEW='game';G={mode:'hzw'};let k=0;
+  const nx=()=>{if(k>=L.length)return end(L.length,L.length);const x=L[k];screen(x,bar(k,L.length,'New characters'),{skip:1,onDone:()=>{k++;nx()}})};nx()};
+window.hzPractice=function(){const A=list(),W=A.filter(x=>done(x.c)),P=shuf(W.length>=4?W:A.slice(0,Math.max(8,W.length))).slice(0,8);if(!P.length)return hzHub();VIEW='game';G={mode:'hzw'};let k=0,ok=0;
+  const nx=()=>{if(k>=P.length)return end(ok,P.length);const x=P[k];screen(x,bar(k,P.length,'Hanzi Writing'),{blind:1,skip:1,onDone:r=>{if(r&&r.tries<=Math.ceil(r.strokes*1.5))ok++;k++;nx()}})};nx()};
+function end(ok,n){try{sfx('win')}catch(e){}VIEW='menu';
+  $.innerHTML=`<h1>${ok>=n*.7?'🎉 Great writing!':'💪 Keep practising!'}</h1>${typeof mxScene=='function'?mxScene(ok>=n*.7?'cheer':'keep',1):''}<div class="card" style="text-align:center"><b style="font-size:22px">${ok} / ${n}</b><div class="mu">characters written well</div></div>
+  <div class="endb"><button class="p w" style="text-align:center" onclick="hzPractice()">Practice again</button><button class="w" style="text-align:center" onclick="hzHub()">All characters</button></div>`}
 })();
 </script>
 

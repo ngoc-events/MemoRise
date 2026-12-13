@@ -1,8 +1,10 @@
 // Network-first: always tries the newest version online, falls back to cache offline.
-const CACHE = 'memorise-v127';
+const CACHE = 'memorise-v128';
+// the app's data files (vocabulary, mascots, landmarks, backgrounds, pictures, lessons) – keep in step with the <script src> list in index.html
+const DATA = ["vocab/index.js", "vocab/ru.js", "vocab/es.js", "vocab/vi.js", "vocab/zh.js", "vocab/ko.js", "vocab/fr.js", "mascots/ru.js", "mascots/es.js", "mascots/vi.js", "mascots/zh.js", "mascots/fr.js", "mascots/ko.js", "landmarks/vi.js", "landmarks/es.js", "landmarks/ru.js", "landmarks/zh.js", "landmarks/ko.js", "landmarks/fr.js", "landmarks/journey_map.js", "backgrounds/app.js", "backgrounds/journey.js", "backgrounds/journey_ko.js", "pictures/numbers.js", "pictures/fixed.js", "data/ru_grammar.js", "data/ru_dialogues.js", "data/ko_grammar.js", "data/fr_grammar.js", "data/zh_grammar.js", "data/zh_homophones.js", "data/zh_hanzi100.js", "data/grammar_vi.js"];
 self.addEventListener('install', e => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'index.html', 'manifest.webmanifest', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'])));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'index.html', 'manifest.webmanifest', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'].concat(DATA))));
 });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

@@ -12,7 +12,8 @@ A vocabulary-learning web app (Russian, Spanish, Vietnamese, Chinese, Korean, Fr
 | `landmarks/` | Landmark & culture pictures per course, plus `journey_map.js` (landmarks and decorations along the Journey path) |
 | `backgrounds/` | App background pattern, Journey backgrounds, Korean Journey scenes |
 | `pictures/` | Number pictures and fixed word pictures (weekdays…) |
-| `data/` | Lesson data: grammar (ru, ko, fr, zh), Russian dialogues, Hanzi 100, Chinese homophones, Vietnamese grammar labels |
+| `data/` | Lesson data: grammar (ru, ko, fr, zh), Russian dialogues, Hanzi 100, Chinese homophones, Vietnamese grammar labels, `abc.js` (Alphabet & sounds – the first Unit of every A1 course) |
+| `logo.png` | App logo for in-app screens; the icons (`icon-*.png`, `apple-touch-icon.png`, `favicon-32.png`) are made from the same artwork |
 | `library/` | Picture library (`illib.json`) and Explore sets |
 | `content.json` | Default vocabulary for devices that already have the app – rebuilt from `vocab/` |
 | `tools/` | `node tools/build_content.js` rebuilds `content.json` (`--check` only compares) |
